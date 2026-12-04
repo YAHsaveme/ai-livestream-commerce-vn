@@ -33,7 +33,7 @@ $env:LIVEKIT_PUBLISH = "0"
 uv run --project services/product/backend_service uvicorn backend.main:app --port 8800
 ```
 
-Open `http://127.0.0.1:8800/health/live` to confirm the process is running. This mode exercises the control API without provider credentials or a LiveKit server. It uses a mock renderer and tone audio. To open the developer console, use Node.js and npm in a second terminal:
+Open `http://127.0.0.1:8800/health/live` to confirm the process is running. This mode exercises the control API without provider credentials or a LiveKit server. It uses a mock renderer and tone audio. Script-set authoring requires a configured PostgreSQL database. To open the developer console, use Node.js and npm in a second terminal:
 
 ```bash
 cd workbench
